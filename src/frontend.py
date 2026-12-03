@@ -10,6 +10,7 @@ Features:
 """
 import base64
 from pathlib import Path
+import os
 import base64
 from pathlib import Path
 import requests
@@ -17,6 +18,8 @@ import streamlit as st
 from datetime import datetime
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
+
+API_BASE_URL = os.getenv("API_BASE_URL", "http://127.0.0.1:8000")
 
 
 def load_logo_b64(filename: str) -> str:
@@ -35,9 +38,6 @@ def load_logo_b64(filename: str) -> str:
 
 METRO_LOGO_URI = load_logo_b64("Metro_logo.png")
 PAGADI_LOGO_URI = load_logo_b64("Puneri_pagadi_logo.png")
-
-API_BASE_URL = "http://127.0.0.1:8000"
-ROOT_DIR = Path(__file__).resolve().parent.parent
 
 
 def load_logo_base64(filename: str) -> str:
