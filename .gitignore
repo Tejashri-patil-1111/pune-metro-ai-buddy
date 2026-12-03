@@ -1,0 +1,28 @@
+# Environment Variables & Secrets
+.env
+*.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Virtual Environment
+venv/
+.venv/
+.venv_metro/
+env/
+assets/
+.github/
+.pytest_cache/
+working_ui_export.csv
+# Runtime Logs & Databases
+logs/*.log
+*.db
+*.sqlite3
+
+# OS Specific
+.DS_Store
+Thumbs.db

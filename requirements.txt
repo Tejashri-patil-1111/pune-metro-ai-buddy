@@ -1,0 +1,25 @@
+# Azure Cloud SDKs
+azure-search-documents==11.6.0b1
+azure-storage-blob==12.23.0
+azure-core==1.31.0
+openai==1.54.3
+
+# Web APIs & Frontend
+fastapi==0.115.4
+uvicorn==0.32.0
+streamlit==1.39.0
+requests==2.32.3
+pydantic==2.9.2
+pydantic-settings==2.6.1
+
+# Database & Logging
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+
+# Testing & Utilities
+python-dotenv==1.0.1
+tiktoken==0.8.0
+pytest==8.3.3
+httpx==0.27.2
+pypdf==5.1.0
+azure-ai-documentintelligence
