@@ -2,9 +2,9 @@ name: Pune Metro AI - CI/CD Pipeline
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "main", "main_metro" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "main", "main_metro" ]
   workflow_dispatch:
 
 jobs:
@@ -43,7 +43,7 @@ jobs:
   deploy-to-azure:
     needs: build-and-test
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push' && vars.ENABLE_AZURE_DEPLOY == 'true'
+    if: (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/main_metro') && github.event_name == 'push' && vars.ENABLE_AZURE_DEPLOY == 'true'
 
     steps:
       - name: Checkout Repository
