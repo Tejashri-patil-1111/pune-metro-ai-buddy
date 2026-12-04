@@ -250,9 +250,15 @@ ANIMATED_CSS_AND_TRAINS = f"""
     color: {theme['text']};
 }}
 
+header[data-testid="stHeader"] {{
+    background: transparent !important;
+    height: 2rem !important;
+}}
+
 .main .block-container {{
     position: relative;
     z-index: 2;
+    padding-top: 1.1rem !important;
 }}
 
 /* Sidebar Styling */
@@ -326,14 +332,14 @@ button[data-baseweb="tab"][aria-selected="true"] {{
     width: 100%;
     height: 3px;
 }}
-.track-purple {{ top: 26%; background: linear-gradient(90deg, transparent, #9333ea, #c084fc, transparent); box-shadow: 0 0 14px #9333ea; }}
-.track-aqua   {{ top: 58%; background: linear-gradient(90deg, transparent, #06b6d4, #67e8f9, transparent); box-shadow: 0 0 14px #06b6d4; }}
-.track-pink   {{ top: 82%; background: linear-gradient(90deg, transparent, #ec4899, #f9a8d4, transparent); box-shadow: 0 0 16px #ec4899; }}
+.track-purple {{ top: 48%; background: linear-gradient(90deg, transparent, #9333ea, #c084fc, transparent); box-shadow: 0 0 14px #9333ea; }}
+.track-aqua   {{ top: 70%; background: linear-gradient(90deg, transparent, #06b6d4, #67e8f9, transparent); box-shadow: 0 0 14px #06b6d4; }}
+.track-pink   {{ top: 88%; background: linear-gradient(90deg, transparent, #ec4899, #f9a8d4, transparent); box-shadow: 0 0 16px #ec4899; }}
 
 /* Moving Train 1 (Left to Right - Purple Line) */
 .train-ltr {{
     position: absolute;
-    top: calc(26% - 44px);
+    top: calc(48% - 44px);
     width: 360px;
     height: 50px;
     background-repeat: no-repeat;
@@ -345,7 +351,7 @@ button[data-baseweb="tab"][aria-selected="true"] {{
 /* Moving Train 2 (Right to Left - Pink Line Express) */
 .train-rtl {{
     position: absolute;
-    top: calc(82% - 44px);
+    top: calc(88% - 44px);
     width: 360px;
     height: 50px;
     background-repeat: no-repeat;
@@ -357,7 +363,7 @@ button[data-baseweb="tab"][aria-selected="true"] {{
 /* Moving Train 3 (Left to Right - Aqua Line) */
 .train-aqua {{
     position: absolute;
-    top: calc(58% - 44px);
+    top: calc(70% - 44px);
     width: 330px;
     height: 46px;
     background-repeat: no-repeat;
@@ -382,8 +388,8 @@ button[data-baseweb="tab"][aria-selected="true"] {{
     background: {theme['hero_grad']};
     border: 1px solid {theme['border']};
     border-radius: 18px;
-    padding: 1.3rem 1.8rem;
-    margin-bottom: 1.2rem;
+    padding: 0.95rem 1.5rem;
+    margin-bottom: 0.75rem;
     backdrop-filter: blur(12px);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.14);
     animation: fadeSlideIn 0.6s ease-out;
@@ -496,7 +502,7 @@ st.markdown(
     f"""
 <div class="hero-box">
 <div class="hero-flex" style="justify-content: space-between;">
-<div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
+<div style="display:flex;align-items:center;gap:18px;flex-wrap:nowrap;">
 {metro_logo_html}
 <div>
 <div class="hero-title">Pune Metro AI Commuter Buddy</div>
