@@ -14,7 +14,7 @@ venv/
 .venv/
 .venv_metro/
 env/
-assets/
+
 .pytest_cache/
 working_ui_export.csv
 # Runtime Logs & Databases
